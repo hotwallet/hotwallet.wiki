@@ -4,7 +4,7 @@
 
 ### HotWallet
 
-HotWallet is an open source wallet management app for Android, iOS and web.
+[HotWallet](https://hotwallet.com) is an open source wallet management app for Android, iOS and web.
 
 HotWallet has a marketplace of third-party apps that can integrate with users' wallets.
 
