@@ -8,5 +8,5 @@
 
 ### Links
 
-- [Developer API](https://github.com/hotwallet/hotwallet/wiki/HotWallet-Developer-API)
-- [Example App](https://github.com/hotwallet/hotwallet-app-news)
+- [HotWallet Apps API](https://github.com/hotwallet/hotwallet/wiki/HotWallet-Developer-API)
+- [Example App (Crypto News)](https://github.com/hotwallet/hotwallet-app-news)
