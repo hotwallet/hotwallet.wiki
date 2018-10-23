@@ -2,7 +2,7 @@
   <img style="display: block; margin:auto;" src="https://hotwallet.com/hotwallet-144x144.png" />
 </div>
 
-[HotWallet](https://hotwallet.com) is an open source wallet management app for Android, iOS and web 
+[HotWallet](https://hotwallet.com) is an open source wallet management app for Android, iOS and web, 
 with a marketplace of third-party apps.
 
 ### Submit your app
