@@ -4,9 +4,9 @@
 
 ### Overview
 
-HotWallet is an app for users to manage their crypto wallets anonymously.
+HotWallet is an open source wallet management app for Android, iOS and web.
 
-HotWallet provides a platform for integrating third-party apps with permissioned access to users' wallets.
+HotWallet has a marketplace of third-party apps that can integrate with users' wallets.
 
 ### Submit your app
 
@@ -19,7 +19,7 @@ HotWallet apps are web apps served via [GitHub Pages](https://pages.github.com).
     <script src="https://hotwallet.com/app.js"></script>
     ```
 3. Create [`hotwallet.json`]() in the root of your GitHub repository
-4. Publish your app on GitHub Pages using the [`/docs` folder](https://help.github.com/articles/configuring-a-publishing-source-for-github-pages/#publishing-your-github-pages-site-from-a-docs-folder-on-your-master-branch)
+4. Publish your app on GitHub Pages in the [`/docs` folder](https://help.github.com/articles/configuring-a-publishing-source-for-github-pages/#publishing-your-github-pages-site-from-a-docs-folder-on-your-master-branch)
 5. When your app is approved, it will be available on the [Apps](https://hotwallet.com/apps) page!
 
 > Feel free to chat with us in our [Telegram channel](https://t.me/hotwalletapp)
