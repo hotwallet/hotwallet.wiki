@@ -6,4 +6,7 @@
 
 [hotwallet.com](https://hotwallet.com)
 
+### Links
+
 - [Developer API](https://github.com/hotwallet/hotwallet/wiki/HotWallet-Developer-API)
+- [Example App](https://github.com/hotwallet/hotwallet-app-news)
