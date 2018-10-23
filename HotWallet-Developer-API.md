@@ -2,8 +2,6 @@
   <img style="display: block; margin:auto;" src="https://hotwallet.com/hotwallet-144x144.png" />
 </div>
 
-# HotWallet Developer API
-
 ### Overview
 
 HotWallet is an app for users to manage their crypto wallets anonymously.
