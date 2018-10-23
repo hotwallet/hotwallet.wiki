@@ -2,11 +2,8 @@
   <img style="display: block; margin:auto;" src="https://hotwallet.com/hotwallet-144x144.png" />
 </div>
 
-# HotWallet
-
-[HotWallet](https://hotwallet.com) is an open source wallet management app for Android, iOS and web.
-
-HotWallet has a marketplace of third-party apps that can integrate with users' wallets.
+[HotWallet](https://hotwallet.com) is an open source wallet management app for Android, iOS and web 
+with a marketplace of third-party apps.
 
 ### Submit your app
 
