@@ -32,10 +32,10 @@ The following is the current proposed API:
 Since users are anonymous, the following crypto toolkit is available for identifying accounts:
 
 - `HotWallet.Account.getPublicKey()`
-- `HotWallet.Account.signMessage(message)`
-- `HotWallet.Account.verifyMessage(publicKey, message, signature)`
-- `HotWallet.Account.encryptMessage(message)`
-- `HotWallet.Account.decryptMessage(encryptedMessage)`
+- `HotWallet.Account.signMessage({ message })`
+- `HotWallet.Account.verifyMessage({ publicKey, message, signature })`
+- `HotWallet.Account.encryptMessage({ message })`
+- `HotWallet.Account.decryptMessage({ encryptedMessage })`
 
 ### Prices
 
@@ -46,13 +46,13 @@ Since users are anonymous, the following crypto toolkit is available for identif
 ##### `wallets.read` - Read-only access to wallets
 
 - `HotWallet.Wallets.getWallets()`
-- `HotWallet.Wallets.getWallet(walletId)`
+- `HotWallet.Wallets.getWallet({ walletId })`
 - `HotWallet.Wallets.getBalances()`
 - `HotWallet.Wallets.getUnusedAddress()`
-- `HotWallet.Wallets.reserveAddress(address)`
-- `HotWallet.Wallets.unreserveAddress(address)`
+- `HotWallet.Wallets.reserveAddress({ address })`
+- `HotWallet.Wallets.unreserveAddress({ address })`
 - `Wallet.getTransactions()`
-- `Wallet.verifyMessage(publicKey, message, signature)`
+- `Wallet.verifyMessage({ publicKey, message, signature })`
 
 ##### `transactions.full` - Full access to manually entered transactions
 
@@ -66,16 +66,16 @@ Since users are anonymous, the following crypto toolkit is available for identif
 - `HotWallet.Transactions.delete()`
 - `HotWallet.Transactions.create()`
 - `HotWallet.Wallets.create()`
-- `Wallet.rename(name)`
-- `Wallet.send(options)`
+- `Wallet.rename({ name })`
+- `Wallet.sendPayment({ amount, address })`
 - `Wallet.delete()`
 
 ##### `wallets.full` - Full access to wallets
 
 - `Wallet.create()`
-- `Wallet.rename(name)`
-- `Wallet.signMessage(message)`
-- `Wallet.send(options)`
+- `Wallet.rename({ name })`
+- `Wallet.signMessage({ message })`
+- `Wallet.sendPayment({ amount, address })`
 - `Wallet.delete()`
 
 > Note: These actions will always prompt for confirmation from the user.
