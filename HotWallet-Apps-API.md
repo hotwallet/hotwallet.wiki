@@ -39,7 +39,7 @@ Since users are anonymous, the following crypto toolkit is available for identif
 
 ### Prices
 
-- `HotWallet.Prices.get(symbols)`
+- `HotWallet.Prices.get({ symbols })`
 
 ### Permissions
 
